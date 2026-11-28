@@ -1,0 +1,7 @@
+# This file is created by ibus-daemon, please do not modify it.
+# This file allows processes on the machine to find the
+# ibus session bus with the below address.
+# If the IBUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+IBUS_ADDRESS=unix:path=/goinfre/nfavier/.cache/ibus/dbus-MtbV1VAG,guid=232f7e9e5fa90e736d159e376b017ddd
+IBUS_DAEMON_PID=3042811

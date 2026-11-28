@@ -1,11 +1,14 @@
 # ~/.config/ghostty/config.ghostty
 # Ported from iTerm2 "Default" profile
 
+gtk-titlebar = false
+maximize = true
+
 # ---- Font ----
 font-family = "VictorMono Nerd Font Mono"
 font-style = Bold
-font-size = 16
-font-family = "FiraCode Nerd Font Mono"
+font-size = 12
+font-family = "VictorMono Nerd Font Mono"
 font-feature = calt
 font-feature = liga
 
@@ -44,15 +47,22 @@ notify-on-command-finish = unfocused
 notify-on-command-finish-action = bell,notify
 notify-on-command-finish-after = 15s
 
+keybind = ctrl+enter=toggle_fullscreen
 # ---- Splits ----
 keybind = cmd+d=new_split:right
 keybind = cmd+shift+d=new_split:down
-keybind = cmd+alt+left=goto_split:left
-keybind = cmd+alt+right=goto_split:right
+keybind = cmd+ctrl+h=goto_split:left
+keybind = cmd+ctrl+l=goto_split:right
 # Verify these two against: ghostty +list-actions | grep goto_split
 # They may need to be up/down rather than top/bottom.
-keybind = cmd+alt+up=goto_split:top
-keybind = cmd+alt+down=goto_split:bottom
+keybind = cmd+ctrl+k=goto_split:top
+keybind = cmd+ctrl+j=goto_split:bottom
+
+keybind = cmd+ctrl+shift+h=resize_split:left,10
+keybind = cmd+ctrl+shift+j=resize_split:down,10
+keybind = cmd+ctrl+shift+k=resize_split:up,10
+keybind = cmd+ctrl+shift+l=resize_split:right,10
+
 keybind = cmd+shift+z=toggle_split_zoom
 keybind = cmd+shift+equal=equalize_splits
 
@@ -78,7 +88,7 @@ keybind = cmd+shift+g=text:git status\n
 
 # ---- Quick Terminal ----
 # cmd+grave is taken by macOS ("Move focus to next window"), hence ctrl.
-keybind = global:ctrl+`=toggle_quick_terminal
+keybind = global:cmd+`=toggle_quick_terminal
 quick-terminal-position = top
 quick-terminal-size = 50%
 quick-terminal-screen = main
