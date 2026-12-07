@@ -1,0 +1,85 @@
+# Tokyo Night — night
+# Single source of truth for the palette used across this repo.
+# Values taken from folke/tokyonight.nvim (lua/tokyonight/colors/{storm,night}.lua)
+# and extras/kitty/tokyonight_night.conf.
+
+[bg]
+bg           = "#1a1b26"  # main background
+bg_dark      = "#16161e"  # statusline, popups
+bg_dark1     = "#0c0e14"
+bg_highlight = "#292e42"  # cursorline, separators, borders
+black        = "#15161e"  # terminal color0 / border
+# storm shades (used by sketchybar for chips/popups)
+storm_bg      = "#24283b"
+storm_bg_dark = "#1f2335"
+
+[fg]
+fg        = "#c0caf5"
+fg_dark   = "#a9b1d6"
+fg_gutter = "#3b4261"
+comment   = "#565f89"
+dark3     = "#545c7e"
+dark5     = "#737aa2"
+terminal_black = "#414868"
+
+[accent]
+blue      = "#7aa2f7"
+blue0     = "#3d59a1"
+blue1     = "#2ac3de"
+blue2     = "#0db9d7"
+blue5     = "#89ddff"
+blue6     = "#b4f9f8"
+blue7     = "#394b70"
+cyan      = "#7dcfff"
+green     = "#9ece6a"
+green1    = "#73daca"
+green2    = "#41a6b5"
+teal      = "#1abc9c"
+magenta   = "#bb9af7"
+magenta2  = "#ff007c"
+purple    = "#9d7cd8"
+red       = "#f7768e"
+red1      = "#db4b4b"
+orange    = "#ff9e64"
+yellow    = "#e0af68"
+
+[semantic]
+selection        = "#283457"  # bg_visual
+search           = "#3d59a1"  # blue0
+border_highlight = "#27a1b9"
+error   = "#db4b4b"  # red1
+warning = "#e0af68"  # yellow
+info    = "#0db9d7"  # blue2
+hint    = "#1abc9c"  # teal
+todo    = "#7aa2f7"  # blue
+
+[git]
+add    = "#449dab"
+change = "#6183bb"
+delete = "#914c54"
+
+[diff]
+add    = "#243e4a"
+delete = "#4a272f"
+change = "#1f2231"
+text   = "#394b70"
+
+[terminal]
+color0  = "#15161e"
+color1  = "#f7768e"
+color2  = "#9ece6a"
+color3  = "#e0af68"
+color4  = "#7aa2f7"
+color5  = "#bb9af7"
+color6  = "#7dcfff"
+color7  = "#a9b1d6"
+color8  = "#414868"
+color9  = "#ff899d"
+color10 = "#9fe044"
+color11 = "#faba4a"
+color12 = "#8db0ff"
+color13 = "#c7a9ff"
+color14 = "#a4daff"
+color15 = "#c0caf5"
+color16 = "#ff9e64"
+color17 = "#db4b4b"

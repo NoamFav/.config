@@ -18,7 +18,9 @@ step() { printf '\n\033[1;34m==>\033[0m %s\n' "$*"; }
 have() { command -v "$1" >/dev/null 2>&1; }
 
 step "submodules"
-git -C "$CONFIG" submodule update --init --recursive
+# --remote follows the branch = 42 in .gitmodules; without it git checks out
+# whatever commit the 42 branch last recorded, which goes stale fast
+git -C "$CONFIG" submodule update --init --recursive --remote
 
 step "zsh"
 ln -sfn "$CONFIG/zsh/.zshrc" "$HOME/.zshrc"
@@ -30,6 +32,7 @@ plugins=(
     "zsh-users/zsh-autosuggestions"
     "zsh-users/zsh-completions"
     "Aloxaf/fzf-tab"
+    "wfxr/forgit" # sourced after OMZ in core/oh-my-zsh.zsh
 )
 for repo in "${plugins[@]}"; do
     dest="$ZSH_DIR/custom/plugins/${repo#*/}"
