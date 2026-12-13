@@ -102,6 +102,9 @@ broken_symlink: { foreground: "#ff007c" }
 broken_path_overlay: { foreground: "#ff007c" }
 
 filenames:
+  # >>> cc-status
+  # <<< cc-status
+
   "Dockerfile":
     filename:
       foreground: "#2ac3de"
