@@ -102,7 +102,34 @@ broken_symlink: { foreground: "#ff007c" }
 broken_path_overlay: { foreground: "#ff007c" }
 
 filenames:
-  # >>> cc-status
+  # >>> cc-status (generated from .status, hands off)
+  "ft_resume": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "AgentSmith": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "RAG": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "call_me_maybe": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "FlyIn": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "Push_Swap": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "A_maze_ing": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "CodeCultivation": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "CodeNexus": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "CosmicData": {icon: {glyph: "󰔟", style: {foreground: "#e0af68"}}, filename: {foreground: "#e0af68", is_bold: true}}
+  "DataArchivist": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "DataDeck": {icon: {glyph: "󰔟", style: {foreground: "#e0af68"}}, filename: {foreground: "#e0af68", is_bold: true}}
+  "DataQuest": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "FuncMage": {icon: {glyph: "󰔟", style: {foreground: "#e0af68"}}, filename: {foreground: "#e0af68", is_bold: true}}
+  "GardenGuardian": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "GrowingCode": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "Pacman": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "TheCodex": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "TheMatrix": {icon: {glyph: "󰔟", style: {foreground: "#e0af68"}}, filename: {foreground: "#e0af68", is_bold: true}}
+  "Libnf": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "Born2beRoot": {icon: {glyph: "", style: {foreground: "#9ece6a"}}, filename: {foreground: "#9ece6a", is_bold: true}}
+  "Inception": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "Net_Practice": {icon: {glyph: "󰔟", style: {foreground: "#e0af68"}}, filename: {foreground: "#e0af68", is_bold: true}}
+  "Codexion": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "TheAnswerProtocol": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "tree_nity": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
+  "Ft_transcendance": {icon: {glyph: "", style: {foreground: "#565f89"}}, filename: {foreground: "#565f89", is_bold: true}}
   # <<< cc-status
 
   "Dockerfile":
