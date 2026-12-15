@@ -1,18 +1,35 @@
-gh-dash/
-gh/
-git/
-iterm2/
-.DS_store
+# ── ignore everything at the top of ~/.config ──
+/*
+
+# ── allow only what you want ──
+!/.gitignore
+!/nvim/
+!/ghostty/
+!/yazi/
+!/lazygit/
+!/atuin/
+!/oh-my-posh/
+!/onefetch/
+!/zsh/
+!/fontconfig/
+!/gtk-3.0/
+!/gtk-4.0/
+
+# ── inside allowed folders, block secrets and state ──
+lazygit/state.yml
+atuin/*
+!atuin/config.toml
 **/.git
-
-music/
-btop/
-dictionaries/
 spell/
+dictionaries/
+vercel-plugin/
 
-*.bak
+# ── safety net, anywhere ──
+*.db
+*.sqlite*
 *.log
+*.bak
 *.swp
 *.swo
 *~
-vercel-plugin/
+.DS_Store
