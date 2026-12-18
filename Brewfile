@@ -291,18 +291,56 @@ brew "felixkratz/formulae/sketchybar", trusted: true
 brew "teamookla/speedtest/speedtest", trusted: true
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace", trusted: true
+# Live wallpaper app
+cask "backdrop"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
+# 3D creation suite
+cask "blender"
+# E-books management software
+cask "calibre"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Tool to run Windows software
+cask "crossover"
+# Run Stable Diffusion locally
+cask "diffusionbee"
+# Voice and text chat software
+cask "discord"
+# Web browser focusing on privacy
+cask "duckduckgo"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# 2D and 3D game engine
+cask "godot"
+# Web browser
+cask "google-chrome"
 # Desktop automation application
 cask "hammerspoon"
+# Sandbox construction video game
+cask "minecraft"
 # App to write, plan, collaborate, and get organised
 cask "notion"
+# Calendar for professionals and teams
+cask "notion-calendar"
 # Command-line interface for Notion
 cask "notion-cli"
+# Get up and running with large language models locally
+cask "ollama-app"
+# Verify system files structure, run miscellaneous maintenance and more
+cask "onyx"
+# Minecraft launcher
+cask "prismlauncher"
 # Tool that provides consistent, highly configurable symbols for apps
 cask "sf-symbols"
 # System monitor for the menu bar
 cask "stats"
+# Video game digital distribution service
+cask "steam"
+# Interior design application
+cask "sweet-home3d"
+# Management tool for Unity
+cask "unity-hub"
 # Virtual machines UI using QEMU
 cask "utm"
 # Network protocol analyzer
@@ -312,18 +350,15 @@ cask "zen"
 mas "CANAL+", id: 694580816
 mas "Canva", id: 897446215
 mas "Codye", id: 1516894961
-mas "Coupert For Safari", id: 1531442936
-mas "CSV Editor Pro X", id: 6477299212
 mas "Developer", id: 640199958
 mas "Git Streaks", id: 1525795950
 mas "Grammarly for Safari", id: 1462114288
-mas "GrandPerspective", id: 1111570163
-mas "Hand Mirror", id: 1502839586
 mas "Icon Set Creator", id: 939343785
 mas "Image2Icon", id: 992115977
 mas "keymapp", id: 6472865291
 mas "Keynote", id: 409183694
 mas "Keynote", id: 361285480
+mas "Kindle", id: 302584613
 mas "MindNode", id: 6446116532
 mas "Mini Motorways", id: 1456188526
 mas "Numbers", id: 409203825
